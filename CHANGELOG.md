@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+- **Start Screen 1-Click Hardware Auto-Tune Benchmark & Manual Quality Controls (`index.html`, `styles.css`, `game.js`):**
+  - Added the **`⚡ AUTO-TUNE OPTIMAL`** live GPU benchmark strip directly on the Start Screen across all platforms, plus manual **`ULTRA` / `LAPTOP` / `LITE`** override pills and **`↺ RESET`**, persisting the benchmark-tuned tier & resolution scale across launches.
+
 ## 1.1.0
 - **Windows Laptop / Lenovo Yoga GPU & Precision Trackpad Optimization (`launch.py`, `city.js`, `game.js`, `styles.css`, `index.html`):**
   - **Windows GPU Auto-Tiering (`⚡ GFX: LAPTOP`)**: Added live WebGL `UNMASKED_RENDERER_WEBGL` probing in `FOD_HW` (`ultra` / `balanced` / `lite`), auto-selecting `balanced` on Windows integrated GPUs (Lenovo Yoga Intel UHD / Iris Xe / Arc / AMD Radeon iGPU / Adreno) to skip shadows, MSAA, offscreen bloom, and DWM `backdrop-filter` blur readbacks (`html.win-perf`), cap pixel ratio at `1.0` with a Live Adaptive FPS Resolution Governor, and launch Chrome/Edge on Windows with `--ignore-gpu-blocklist`, `--enable-gpu-rasterization`, and `--disable-features=OverscrollHistoryNavigation`.
